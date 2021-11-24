@@ -1,5 +1,5 @@
 # C_Page
 
-* [Home](../Home)
-* [Services](../Services)
+* [Home](./Home)
+* [Services](./Services)
 * model
