@@ -10,7 +10,10 @@ It provides functions for writing and getting data from the cloud which all othe
 
 ## stateService.ts
 
+This controls the read and write to the global state of the app, which looks like this:
 
+### loadState()
+### updateHeads()
 
 ## budgetService.ts
 
