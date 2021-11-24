@@ -6,8 +6,21 @@ The Services folder is home to all functions the app will need to connect to the
 There are different files, all of which have their specific function.
 
 ## httpService.ts
+
+This service is the base for all connections to the cloud.
+It provides functions for writing and getting data from the cloud which all other services use.
+
 ## stateService.ts
+
+
+
 ## budgetService.ts
+
+
 ## itemService.ts
+
+
 ## batchService.ts
+
+
 ## logService.ts
