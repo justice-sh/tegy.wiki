@@ -12,8 +12,8 @@ It provides functions for writing and getting data from the cloud which all othe
 
 This controls the read and write to the global state of the app, which looks like this:
 
-### loadState()
-### updateHeads()
+#### loadState()
+#### updateHeads()
 
 ## budgetService.ts
 
